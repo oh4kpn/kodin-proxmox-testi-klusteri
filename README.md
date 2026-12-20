@@ -4,7 +4,7 @@
 
 ## Kokonaiskuva
 
-* **Rakenne:** 3 PVE-nodea (`pve-hp`, `pve-dell-1`, `pve-dell-2`) + ulkoinen **Qdevice** (4 ääntä, kvoorumi 3).
+* **Rakenne:** 3 PVE-nodea (`pve-hp`, `pve-dell-1`, `pve-dell-2`) + ulkoinen **Qdevice** (4 ääntä, kvoorumi 3) - käytössä last man standing - äänestely, joten minimissään setuppia voi ajaa yhdellä noodilla + ulkoisella äänestimellä (raspi).
 
 * **Laskenta ja muisti:** Yhteensä 28 CPU-säiettä ja noin 78 GiB RAM.
 
