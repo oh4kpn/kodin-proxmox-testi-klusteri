@@ -16,9 +16,9 @@
 
 | Node | IP | CPU | RAM | Paikallinen NVMe | Verkko (`vmbr0`) | 
 | ----- | ----- | ----- | ----- | ----- | ----- | 
-| **pve-hp** | `10.120.1.136` | Intel Core i7-10700 (16 säiettä) | 31 GiB | 512 GB Samsung + 1 TB WD SN730 (`data1tera` vapaa) | `enp3s0` 2.5GbE (`r8169`) | 
-| **pve-dell-1** | `10.120.1.138` | Intel Core i7-7700 (8 säiettä) | 31 GiB | 250 GB WD Black | `enp2s0` 2.5GbE (`r8169`) | 
-| **pve-dell-2** | `10.120.1.137` | Intel Core i5-7500 (4 säiettä) | 15 GiB | 250 GB WD Black | `nic0` 2.5GbE (`r8169`) | 
+| **pve-hp** | `10.120.1.136` | Intel Core i7-10700 (16 säiettä) | 31 GiB | 512 GB Samsung + 1 TB WD SN730 (`data1tera` vapaa) | 2.5GbE (`r8169`) | 
+| **pve-dell-1** | `10.120.1.138` | Intel Core i7-7700 (8 säiettä) | 31 GiB | 250 GB WD Black | 2.5GbE (`r8169`) | 
+| **pve-dell-2** | `10.120.1.137` | Intel Core i5-7500 (4 säiettä) | 15 GiB | 250 GB WD Black | 2.5GbE (`r8169`) | 
 
 ## Ohjelmisto ja tallennus
 
@@ -34,4 +34,4 @@
 
 * **Hyvä I/O-pohja:** 2.5GbE-nodet ja 10GbE-liitetty `prox-nfs` toimivat luontevana yhdistelmänä levykuville ja varmuuskopioille.
 
-* **Kytkin ja epäsymmetriat:** Unmanaged-kytkin (**ASUS QG-U1080**) pitää verkon yksinkertaisena ilman hallintakerrosta (ei kytkinpuolen VLAN- tai porttikohtaisia säätöjä). `pve-dell-2` on muisti- ja ydinteholtaan kevyin, ja rajapintojen nimet vaihtelevat nodeittain (`enp3s0`, `enp2s0`, `nic0`).
+* **Kytkin ja epäsymmetriat:** Unmanaged-kytkin (**ASUS QG-U1080**) pitää verkon yksinkertaisena ilman hallintakerrosta (ei kytkinpuolen VLAN- tai porttikohtaisia säätöjä). `pve-dell-2` on muisti- ja ydinteholtaan kevyin.
